@@ -68,6 +68,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["From DDS Packets to Robot Shells: Two RCEs in Unitree Robots (CVE-2026-27509 & CVE-2026-27510)"][1245]
 - ["From KernelSnitch to Practical msg_msg/pipe_buffer Heap KASLR Leaks"][1279]
 - ["From prompt to pwned: chaining LLM and web bugs to Admin"][1324]
+- ["futex: remove_waiter stack uaf"][1341]
 - "Fuzzing GPSD"
   - ["The Lexer Harness"][1311]
   - ["Lessons Learned"][1312]
@@ -82,6 +83,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
   - ["Rootkit Detection Engineering"][1282]
 - ["How LLMs Actually Work"][1308]
 - ["Jenny was a Friend of Mine - MCPs and Friends"][1274]
+- ["Inside Pegasus: The evolution of the world’s most notorious spyware system"][1340]
 - ["Intercepting OkHttp at Runtime With Frida - A Practical Guide"][1253]
 - ["IonStack Part II: GhostLock, A Stack-UAF That’s Existed in ALL Linux Distributions for 15 Years"][1333]
 - ["Leveling Up Secure Code Reviews with Claude Code"][1273]
@@ -2866,3 +2868,5 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1337]: https://runiclabs.io/research/qnap-architecture/
 [1338]: https://eugeneyan.com/writing/cybersecurity-evals
 [1339]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_duong.pdf
+[1340]: https://securitylab.amnesty.org/latest/2026/07/inside-pegasus-the-evolution-of-the-worlds-most-notorious-spyware/
+[1341]: https://guysrd.github.io/rtmutex
