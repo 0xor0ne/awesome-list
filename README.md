@@ -1531,6 +1531,7 @@ exploit"][392]
   and security
 * [OT/IoT Security](topics/ot_security.md)
 * [Red Teaming and Offensive Security](topics/red-team-adversary-emulation.md)
+* [github-advisories-ghsa-security-mcp](https://www.mcpstamp.com/free-servers/github-advisories-ghsa-security-mcp/) - Open-source MCP server for searching GitHub Security Advisories and GHSA vulnerability records.
 
 [0]: https://sergioprado.blog/introduction-to-encryption-for-embedded-linux-developers/
 [1]: https://sergioprado.blog/a-hands-on-approach-to-symmetric-key-encryption/
