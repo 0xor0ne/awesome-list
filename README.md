@@ -33,7 +33,9 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["About PCIe DMA Cheats: Protocol, IOMMU, Hardware, and Detection"][1317]
 - ["Achieving remote code execution in LangSmith Playground using unsafe template formatting"][1271]
 - ["AI-FI: Reproducing adb to root on Google's TV Streamer using Claude in less than 15 minutes"][1307]
+- ["AI-Assisted Fuzzing: Generating Harnesses with a Local LLM"][1344]
 - ["AI Assisted Vulnerability Research on Embedded Targets"][1331]
+- ["Analyzing Bytes: Pre-Disassembly Static Binary Analysis"][1343]
 - ["Apache Pony Mail CRLF Injection and SSRF Leading to Full Account Takeover"][1305]
 - ["Bad Epoll: The bug missed by Mythos"][1330]
 - ["Black Box Probing: a Security Analysis of Xiaomi's MJA1 Secure Chip"][1306]
@@ -125,6 +127,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["TP-Link ER605 DDNS Pre-Auth RCE: Chaining CVE-2024-5242, CVE-2024-5243, CVE-2024-5244"][1264]
 - ["Trailmark turns code into graphs"][1286]
 - ["TREVEX: A Black-Box Detection Framework For Data-Flow Transient Execution Vulnerabilities"][1289]
+- ["Two bytes to RCE: chaining rift + PoolSlip into an ASLR-independent nginx 1.30.0 exploit"][1342]
 - ["Unauthenticated RCE in NetSupport Manager - A Technical Deep Dive"][1244]
 - ["V8 Heap Archaeology: Finding Exploitation Artifacts in Chrome’s Memory"][1262]
 - VulHunt
@@ -2870,3 +2873,6 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1339]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_duong.pdf
 [1340]: https://securitylab.amnesty.org/latest/2026/07/inside-pegasus-the-evolution-of-the-worlds-most-notorious-spyware/
 [1341]: https://guysrd.github.io/rtmutex
+[1342]: https://blog.verichains.io/p/two-bytes-to-rce-chaining-rift-poolslip
+[1343]: https://dl.acm.org/doi/pdf/10.1145/3808292
+[1344]: https://www.8ksec.io/ai-assisted-fuzzing-harness-local-llm/
