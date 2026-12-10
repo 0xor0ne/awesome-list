@@ -691,6 +691,8 @@ as CSV, TSV, and tabular JSON.
 
 * [curl][403]: command line tool and library for transferring data with URL
   syntax.
+* [oleg-x402-tools][683]: deterministic x402 payment-gated security/dev utility
+  APIs & MCP tools.
 * [patchelf][414]: small utility to modify the dynamic linker and RPATH of ELF
   executables.
 * [tcpdump][416]: command-line packet analyzer.
@@ -1266,3 +1268,4 @@ as CSV, TSV, and tabular JSON.
 [680]: https://github.com/pyenv/pyenv
 [681]: https://github.com/IamAlch3mist/Awesome-Embedded-Systems-Vulnerability-Research
 [682]: https://github.com/huhusmang/Awesome-LLMs-for-Vulnerability-Detection
+[683]: https://x402.fored.id
