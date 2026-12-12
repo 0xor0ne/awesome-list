@@ -42,6 +42,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Break the Trust Chain of the Ethereum Phone"][1316]
 - ["BRIDGEROUTER: Automated Capability Upgrading of Out-Of-Bounds Write Vulnerabilities to Arbitrary Memory Write Primitives in the Linux Kernel"][1293]
 - ["Building an Encrypted C2 Implant Using QUIC"][1328]
+- ["Bypassing Android Hardware Attestation from the Analyst's Chair"][1346]
 - ["Carbonara: The MediaTek exploit nobody served"][1249]
 - ["CHECK Removed, Context Confused, Checkmate Achieved"][1287]
 - ["Clang Hardening Cheat Sheet - Ten Years Later"][1239]
@@ -76,6 +77,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
   - ["Lessons Learned"][1312]
   - ["The Bugs"][1313]
 - ["General Graboids: Worms and Remote Code Execution in Command & Conquer"][1250]
+- ["HardaBLE: Hardening BLE Against Software Compromise"][1345]
 - ["Harnessing Harnesses - Climbing the LLM Hills"][1327]
 - ["Have you patched? Are you sure? The story of the sticky Supermicro BMC bugs"][1248]
 - ["Here We Go Again: A Five-Bug Chain to Arbitrary APK Install on Samsung S25"][1295]
@@ -2876,3 +2878,5 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1342]: https://blog.verichains.io/p/two-bytes-to-rce-chaining-rift-poolslip
 [1343]: https://dl.acm.org/doi/pdf/10.1145/3808292
 [1344]: https://www.8ksec.io/ai-assisted-fuzzing-harness-local-llm/
+[1345]: https://dl.acm.org/doi/pdf/10.1145/3765613.3811677
+[1346]: https://blog.quarkslab.com/bypassing-android-hardware-attestation.html
