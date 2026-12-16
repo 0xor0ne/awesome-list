@@ -63,6 +63,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - [Dirty Frag][1300]
 - ["DIRTYFREE: Simplified Data-Oriented Programming in the Linux Kernel"][1238]
 - ["Drone Hacking Part 1: Dumping Firmware and Bruteforcing ECC"][1223]
+- ["Exploiting QSEE Vulnerabilities in Google's Wifi Pro"][1347]
 - ["Exploiting CVE-2024-1065 via the Page Cache"][1315]
 - ["Exploiting MediaTek's Download Agent"][1232]
 - ["FatGid: A four-byte type, an eight-byte stride, one root shell"][1318]
@@ -78,6 +79,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
   - ["The Bugs"][1313]
 - ["General Graboids: Worms and Remote Code Execution in Command & Conquer"][1250]
 - ["HardaBLE: Hardening BLE Against Software Compromise"][1345]
+- ["Hardware Hacking: From zero to a Pre-Auth Stack Buffer Overflow on Amazon's best-selling router"][1348]
 - ["Harnessing Harnesses - Climbing the LLM Hills"][1327]
 - ["Have you patched? Are you sure? The story of the sticky Supermicro BMC bugs"][1248]
 - ["Here We Go Again: A Five-Bug Chain to Arbitrary APK Install on Samsung S25"][1295]
@@ -2880,3 +2882,5 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1344]: https://www.8ksec.io/ai-assisted-fuzzing-harness-local-llm/
 [1345]: https://dl.acm.org/doi/pdf/10.1145/3765613.3811677
 [1346]: https://blog.quarkslab.com/bypassing-android-hardware-attestation.html
+[1347]: https://raelize.com/upload/research/2026/OffensiveCon-2026_Exploiting-QSEE-Vulnerabilities-in-Google-Wifi-Pro_v1.0.pdf
+[1348]: https://rotcee.github.io/posts/analyzing-the-mersusys-mb115-4g-router/
