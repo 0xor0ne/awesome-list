@@ -88,6 +88,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
   - ["Rootkit Taxonomy, Hooking Techniques and Tradecraft"][1281]
   - ["Rootkit Detection Engineering"][1282]
 - ["How LLMs Actually Work"][1308]
+- ["Khost: KVM-based Near Native MCU Firmware Rehosting"][1350]
 - ["Jenny was a Friend of Mine - MCPs and Friends"][1274]
 - ["Inside Pegasus: The evolution of the world’s most notorious spyware system"][1340]
 - ["Intercepting OkHttp at Runtime With Frida - A Practical Guide"][1253]
@@ -110,6 +111,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Practical Android Software Protection in the Wild - An Appetizer"][1325]
 - ["Privilege Escalation via a Page Use-After-Free in Qualcomm's AI Accelerator Linux Kernel Driver"][1323]
 - ["Pwning Supercomputers - A 20yo vulnerability in Munge"][1255]
+- ["Qualcomm BootROM A journey through Sahara"][1349]
 - ["Reverse Engineering the Tapo C260 and Tapo Discovery Protocol v2"][1219]
 - ["Revisiting Two-Shot Kernel Shellcode Execution From Control Flow Hijacking"][1288]
 - ["setresuid: Glitching Google's TV Streamer from adb to root"][1335]
@@ -2884,3 +2886,5 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1346]: https://blog.quarkslab.com/bypassing-android-hardware-attestation.html
 [1347]: https://raelize.com/upload/research/2026/OffensiveCon-2026_Exploiting-QSEE-Vulnerabilities-in-Google-Wifi-Pro_v1.0.pdf
 [1348]: https://rotcee.github.io/posts/analyzing-the-mersusys-mb115-4g-router/
+[1349]: https://i.blackhat.com/Asia-26/Presentations/BHAS26-Kozlov-Anufrienko-Qualcom-REV01.pdf
+[1350]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-chunlin.pdf
