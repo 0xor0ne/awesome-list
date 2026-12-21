@@ -84,6 +84,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Have you patched? Are you sure? The story of the sticky Supermicro BMC bugs"][1248]
 - ["Here We Go Again: A Five-Bug Chain to Arbitrary APK Install on Samsung S25"][1295]
 - ["HDD Firmware Hacking Part 1"][1290]
+- ["Hidden beneFITs: Bypassing Signature Verification in U-Boot SPL"][1351]
 - "Hooked on Linux"
   - ["Rootkit Taxonomy, Hooking Techniques and Tradecraft"][1281]
   - ["Rootkit Detection Engineering"][1282]
@@ -120,6 +121,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
   - ["CFG, CET, and Stack Spoofing"][1310]
 - ["SoK: All You Ever Wanted to Know About Bootloader Security But Were Afraid to Ask"][1314]
 - ["Some notes on the security properties of the pipe_buffer kernel object"][1285]
+- ["Static Devirtualization of Tencent VM"][1351]
 - ["Static Devirtualization of Themida"][1292]
 - ["StepStone: LLM-Based GPU Kernel Driver Fuzzing via User-Space Libraries"][1336]
 - ["Table Manners: Diving into Linux Pagetables exp techniques"][1280]
@@ -2888,3 +2890,5 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1348]: https://rotcee.github.io/posts/analyzing-the-mersusys-mb115-4g-router/
 [1349]: https://i.blackhat.com/Asia-26/Presentations/BHAS26-Kozlov-Anufrienko-Qualcom-REV01.pdf
 [1350]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-chunlin.pdf
+[1351]: https://aftermathlabs.net/blog/31/07/2026/
+[1352]: https://www.binarly.io/blog/signature-verification-bypass-in-u-boot-spl
