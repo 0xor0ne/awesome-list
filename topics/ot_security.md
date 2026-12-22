@@ -18,6 +18,8 @@
 * [ICS/SCADA security collection][58]: a collection of resources for geting
   started in ICS/SCADA cybersecurity.
 * [Attify blog][62]: Attify security blog.
+* [Industrial Cyber Brief][67]: morning briefing on OT/ICS security news, with how
+  soon to act and what to do for each item.
 
 ## Companies
 
@@ -161,3 +163,4 @@
 [64]: https://synsaber.com/resources/blog/
 [65]: https://www.sternumiot.com/
 [66]: https://www.sternumiot.com/blog
+[67]: https://brief.girder.in/
