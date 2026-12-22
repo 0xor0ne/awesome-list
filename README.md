@@ -131,6 +131,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["The Hidden Risk of Side-Channel Attacks on Post Quantum Cryptography"][1298]
 - ["The QNAP Pattern"][1337]
 - ["The Story of a Perfect Exploit Chain: Six Bugs That Looked Harmless Until They Became Pre-Auth RCE in a Security Appliance"][1234]
+- ["Three 2026 KVM escapes lived in KVM's in-kernel emulation, not QEMU"][1353]
 - ["Three Bugs Walk Into a PDF: Prototype Pollution, Served Cold"][1304]
 - ["TP-Link ER605 DDNS Pre-Auth RCE: Chaining CVE-2024-5242, CVE-2024-5243, CVE-2024-5244"][1264]
 - ["Trailmark turns code into graphs"][1286]
@@ -2892,3 +2893,4 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1350]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-chunlin.pdf
 [1351]: https://aftermathlabs.net/blog/31/07/2026/
 [1352]: https://www.binarly.io/blog/signature-verification-bypass-in-u-boot-spl
+[1353]: https://ahmedmemon.io/posts/kvm-escape-trilogy-shadow-mmu/
