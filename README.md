@@ -84,7 +84,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Have you patched? Are you sure? The story of the sticky Supermicro BMC bugs"][1248]
 - ["Here We Go Again: A Five-Bug Chain to Arbitrary APK Install on Samsung S25"][1295]
 - ["HDD Firmware Hacking Part 1"][1290]
-- ["Hidden beneFITs: Bypassing Signature Verification in U-Boot SPL"][1351]
+- ["Hidden beneFITs: Bypassing Signature Verification in U-Boot SPL"][1352]
 - "Hooked on Linux"
   - ["Rootkit Taxonomy, Hooking Techniques and Tradecraft"][1281]
   - ["Rootkit Detection Engineering"][1282]
@@ -95,6 +95,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Intercepting OkHttp at Runtime With Frida - A Practical Guide"][1253]
 - ["IonStack Part II: GhostLock, A Stack-UAF That’s Existed in ALL Linux Distributions for 15 Years"][1333]
 - ["Leveling Up Secure Code Reviews with Claude Code"][1273]
+- ["Linux RxGK decrypt-before-MAC bug (DirtyCBC): page-cache write"][1353]
 - ["Living off the Process"][1236]
 - ["Make it Blink: Over-the-air Exploitation of the Philips HUE Bridge"][1294]
 - ["Mitmproxy for Fun and Profit: Interception and Analysis of Application Traffic"][1284]
@@ -2892,3 +2893,4 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1350]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_wang-chunlin.pdf
 [1351]: https://aftermathlabs.net/blog/31/07/2026/
 [1352]: https://www.binarly.io/blog/signature-verification-bypass-in-u-boot-spl
+[1353]: https://delphoslabs.com/blog/linux-rxgk-decrypt-mac/
