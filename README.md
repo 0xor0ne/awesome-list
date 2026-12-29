@@ -24,12 +24,14 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 
 ## 2026
 
+- ["21 Bugs In The Linux Bluetooth Stack: Patch Watch, Part 1"][1356]
 - "A 0-click exploit chain for the Pixel 9"
   - [Part 1][1241]
   - [Part 2][1242]
   - [Part 3][1243]
 - ["A Brief Analysis of a Vulnerability in the Glibc (CVE-2025-4802)"][1277]
 - ["A Race Within A Race: Exploiting CVE-2025-38617 in Linux Packet Sockets"][1283]
+- ["A SIM Hacking Odyssey"][1355]
 - ["About PCIe DMA Cheats: Protocol, IOMMU, Hardware, and Detection"][1317]
 - ["Achieving remote code execution in LangSmith Playground using unsafe template formatting"][1271]
 - ["AI-FI: Reproducing adb to root on Google's TV Streamer using Claude in less than 15 minutes"][1307]
@@ -116,12 +118,15 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Qualcomm BootROM A journey through Sahara"][1349]
 - ["Reverse Engineering the Tapo C260 and Tapo Discovery Protocol v2"][1219]
 - ["Revisiting Two-Shot Kernel Shellcode Execution From Control Flow Hijacking"][1288]
+- ["Route of Root: Bring a "DoS Only" Bug to LPE and Bypass the Existing Patch to Win $10,500 in kernelCTF"][1357]
 - ["setresuid: Glitching Google's TV Streamer from adb to root"][1335]
+- ["SIMurai: Slicing Through the Complexity of SIM Card Security Research"][1358]
 - "Sleeping Beauty"
   - ["Putting Adaptix to Bed with Crystal Palace"][1309]
   - ["CFG, CET, and Stack Spoofing"][1310]
 - ["SoK: All You Ever Wanted to Know About Bootloader Security But Were Afraid to Ask"][1314]
 - ["Some notes on the security properties of the pipe_buffer kernel object"][1285]
+- ["Static Detection of TOCTOU Bugs Caused by Kernel Races"][1354]
 - ["Static Devirtualization of Tencent VM"][1351]
 - ["Static Devirtualization of Themida"][1292]
 - ["StepStone: LLM-Based GPU Kernel Driver Fuzzing via User-Space Libraries"][1336]
@@ -2894,3 +2899,8 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1351]: https://aftermathlabs.net/blog/31/07/2026/
 [1352]: https://www.binarly.io/blog/signature-verification-bypass-in-u-boot-spl
 [1353]: https://delphoslabs.com/blog/linux-rxgk-decrypt-mac/
+[1354]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_han.pdf
+[1355]: https://troopers.de/downloads/troopers26/TR26_A_SIM_Hacking_Odyssey_QADSVY.pdf
+[1356]: https://xchglabs.com/blog/bluez-zero-click.html
+[1357]: https://nebusec.ai/research/cve-2026-43501-route-of-root/
+[1358]: https://www.usenix.org/system/files/usenixsecurity24-lisowski.pdf
