@@ -46,6 +46,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Building an Encrypted C2 Implant Using QUIC"][1328]
 - ["Bypassing Android Hardware Attestation from the Analyst's Chair"][1346]
 - ["Carbonara: The MediaTek exploit nobody served"][1249]
+- ["CATAnA: On the Dangers of SIM-Originating AT Commands"][1362]
 - ["CHECK Removed, Context Confused, Checkmate Achieved"][1287]
 - ["Clang Hardening Cheat Sheet - Ten Years Later"][1239]
 - ["CrackArmor: Multiple vulnerabilities in AppArmor"][1267]
@@ -73,6 +74,7 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Fit for Detection: Hunting U-Boot Vulnerabilities at Scale"][1334]
 - ["From DDS Packets to Robot Shells: Two RCEs in Unitree Robots (CVE-2026-27509 & CVE-2026-27510)"][1245]
 - ["From KernelSnitch to Practical msg_msg/pipe_buffer Heap KASLR Leaks"][1279]
+- ["From P-Code to GNN: extract binary code semantics"][1363]
 - ["From prompt to pwned: chaining LLM and web bugs to Admin"][1324]
 - ["futex: remove_waiter stack uaf"][1341]
 - "Fuzzing GPSD"
@@ -119,12 +121,15 @@ For a deeper dive into cybersecurity-related tools, check out the dedicated **[C
 - ["Reverse Engineering the Tapo C260 and Tapo Discovery Protocol v2"][1219]
 - ["Revisiting Two-Shot Kernel Shellcode Execution From Control Flow Hijacking"][1288]
 - ["Route of Root: Bring a "DoS Only" Bug to LPE and Bypass the Existing Patch to Win $10,500 in kernelCTF"][1357]
+- ["Security Analysis of LTE Connectivity in Connected Cars: A Case Study of Tesla"][1361]
 - ["setresuid: Glitching Google's TV Streamer from adb to root"][1335]
 - ["SIMurai: Slicing Through the Complexity of SIM Card Security Research"][1358]
 - "Sleeping Beauty"
   - ["Putting Adaptix to Bed with Crystal Palace"][1309]
   - ["CFG, CET, and Stack Spoofing"][1310]
 - ["SoK: All You Ever Wanted to Know About Bootloader Security But Were Afraid to Ask"][1314]
+- ["SoK: Attack and Defense Landscape of Agentic AI Systems"][1359]
+- ["SoK: Insecurity of Cellular Basebands"][1360]
 - ["Some notes on the security properties of the pipe_buffer kernel object"][1285]
 - ["Static Detection of TOCTOU Bugs Caused by Kernel Races"][1354]
 - ["Static Devirtualization of Tencent VM"][1351]
@@ -2904,3 +2909,8 @@ https://flattsecurity.medium.com/cve-2021-20226-a-reference-counting-bug-which-l
 [1356]: https://xchglabs.com/blog/bluez-zero-click.html
 [1357]: https://nebusec.ai/research/cve-2026-43501-route-of-root/
 [1358]: https://www.usenix.org/system/files/usenixsecurity24-lisowski.pdf
+[1359]: https://www.usenix.org/system/files/conference/usenixsecurity26/sec26_prepub_kim-juhee-agentic.pdf
+[1360]: https://www.usenix.org/system/files/woot26-carnot.pdf
+[1361]: https://arxiv.org/pdf/2510.22024
+[1362]: https://www.usenix.org/system/files/woot26-lisowski.pdf
+[1363]: https://blog.quarkslab.com/from-p-code-to-gnn-extract-binary-code-semantics.html
